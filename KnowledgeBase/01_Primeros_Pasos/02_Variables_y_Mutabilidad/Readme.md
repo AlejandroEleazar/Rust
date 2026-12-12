@@ -33,19 +33,30 @@ fn main(){
 }
 ```
 
-> [!WARNING]
 > error[E0384]: cannot assign twice to immutable variable `puntos`
+
 >  --> src/main.rs:4:5
+
 >   |
+
 > 2 |     let puntos = 10;
+
 >   |         ------ first assignment to `puntos`
+
 > 3 |     println!("Puntos: {puntos}");
+
 > 4 |     puntos = 20;
+
 >   |     ^^^^^^^^^^^ cannot assign twice to immutable variable
+
 >   |
+
 > help: consider making this binding mutable
+
 >   |
+
 > 2 |     let mut puntos = 10;
+
 >   |         +++
 
 ## Variables mutables con mut.
@@ -121,7 +132,7 @@ fn main(){
 
 > [!TIP]
 > .len() devuelve la longitud de un texto.
->
+
 > [!WARNING]
 > En las variables mutables el tipo no puede cambiar.
 
@@ -134,11 +145,17 @@ fn main(){
 ```
 
 > error[E0308]: mismatched types
+
 >  --> src/main.rs:3:16
+
 >  |
+
 >2 |     let mut espacios = "    ";
+
 >  |                        ------ expected due to this value
+
 >3 |     espacios = espacios.len();
+
 >  |                ^^^^^^^^^^^^^^ expected `&str`, found `usize`
 
 ## Ámbito de bloque.
