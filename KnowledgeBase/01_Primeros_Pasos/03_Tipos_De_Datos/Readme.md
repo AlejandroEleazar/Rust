@@ -140,3 +140,31 @@ fn main() {
 }
 ```
 
+- Se accede a cada elemento con su índice (empieza por 0).
+- .len() devuelve cuantos elementos tiene el array.
+- {:?} imprime el array completo.
+
+> [!WARNING]
+> Si se usa un indice fuera del array da error.
+
+## Conversiones con as
+
+En Rust para hacer conversiones tienes que usar as.
+
+```Rust
+fn main() {
+    let total = 7;
+    let partes = 2;
+    let media = total as f64 / partes as f64;
+    println!("Media: {media}"); // 3.5
+
+    println!("{}", 3.99 as i32); // 3: se descartan los decimales
+    println!("{}", 'A' as u32);  // 65: el código Unicode de la letra
+
+    let grande: i32 = 300;
+    println!("{}", grande as u8); // 44: ¡no cabe en un u8!
+}
+```
+
+> [!WARNING]
+> as no avisa si se pierde información.
